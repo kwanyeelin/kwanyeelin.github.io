@@ -51,7 +51,7 @@ h3 {
 <h3>Selected Honors</h3>
 <div>
     <ul>
-        <li>Outstanding Review, CVPR 2026</li>
+        <li>Outstanding Reviewer, CVPR 2026</li>
 		<li>President Scholarship, 2018</li>
 		<li>Excellent Academic Performance Award, 2018</li>
 		<li>Excellent Undergraduate Student, 2015</li>
